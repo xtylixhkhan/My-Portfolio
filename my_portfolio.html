@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muhammad Junaid — Senior iOS Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg: #0B1220;
+    --surface: #101A2E;
+    --surface-2: #16223A;
+    --line: #223354;
+    --text: #E9EDF6;
+    --muted: #8CA0C2;
+    --gold: #D4A657;
+    --gold-dim: #9C8149;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:'Inter', sans-serif;
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:880px; margin:0 auto; padding:0 28px;}
+
+  header.hero{
+    padding:96px 0 56px;
+    border-bottom:1px solid var(--line);
+  }
+  .eyebrow{
+    font-family:'JetBrains Mono', monospace;
+    font-size:12.5px;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:18px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+  }
+  .eyebrow::before{
+    content:"";
+    width:22px; height:1px;
+    background:var(--gold);
+    display:inline-block;
+  }
+  h1{
+    font-family:'Spectral', serif;
+    font-weight:600;
+    font-size:56px;
+    letter-spacing:-0.01em;
+    line-height:1.05;
+    margin-bottom:14px;
+  }
+  .role{
+    font-family:'JetBrains Mono', monospace;
+    font-size:15px;
+    color:var(--muted);
+    margin-bottom:28px;
+  }
+  .role strong{color:var(--text); font-weight:500;}
+  .summary{
+    max-width:640px;
+    color:var(--muted);
+    font-size:16.5px;
+  }
+
+  .section{padding:56px 0;}
+  .section + .section{border-top:1px solid var(--line);}
+  .sec-head{
+    display:flex;
+    align-items:baseline;
+    justify-content:space-between;
+    margin-bottom:32px;
+  }
+  .sec-head h2{
+    font-family:'Spectral', serif;
+    font-weight:600;
+    font-size:26px;
+  }
+  .sec-count{
+    font-family:'JetBrains Mono', monospace;
+    font-size:12px;
+    color:var(--muted);
+  }
+
+  .statement{
+    border:1px solid var(--line);
+  }
+  .entry{
+    border-bottom:1px solid var(--line);
+    background:var(--surface);
+  }
+  .entry:last-child{border-bottom:none;}
+  .row{
+    padding:18px 22px 4px;
+    display:grid;
+    grid-template-columns:34px 1fr auto;
+    align-items:center;
+    gap:16px;
+  }
+  .idx{
+    font-family:'JetBrains Mono', monospace;
+    font-size:12px;
+    color:var(--gold-dim);
+  }
+  .p-name{font-weight:600; font-size:15.5px;}
+  .p-co{
+    font-family:'JetBrains Mono', monospace;
+    font-size:12px;
+    color:var(--muted);
+    white-space:nowrap;
+  }
+  .entry-body{
+    padding:14px 22px 24px 72px;
+  }
+  .entry-body ul{color:var(--muted); font-size:14px; padding-left:18px; margin-bottom:14px;}
+  .entry-body li{margin-bottom:6px;}
+  .tags{display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px;}
+  .tag{
+    font-family:'JetBrains Mono', monospace;
+    font-size:11px;
+    color:var(--muted);
+    border:1px solid var(--line);
+    padding:3px 9px;
+    border-radius:2px;
+  }
+  .view-link{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    font-family:'JetBrains Mono', monospace;
+    font-size:12.5px;
+    color:var(--gold);
+    text-decoration:none;
+    border-bottom:1px solid var(--gold-dim);
+    padding-bottom:2px;
+    margin-right:16px;
+  }
+  .view-link:hover{color:var(--text); border-color:var(--text);}
+  .sub-label{
+    font-family:'JetBrains Mono', monospace;
+    font-size:12px;
+    color:var(--gold);
+    letter-spacing:.05em;
+    margin:12px 0 6px;
+  }
+
+  footer{
+    padding:48px 0 80px;
+    text-align:center;
+    color:var(--muted);
+    font-family:'JetBrains Mono', monospace;
+    font-size:12px;
+  }
+
+  @media (max-width:640px){
+    header.hero{padding:64px 0 44px;}
+    h1{font-size:38px;}
+    .row{grid-template-columns:24px 1fr; row-gap:6px;}
+    .p-co{grid-column:2; justify-self:start;}
+    .entry-body{padding-left:22px;}
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="hero">
+    <div class="eyebrow">Portfolio</div>
+    <h1>Muhammad Junaid</h1>
+    <div class="role"><strong>Senior iOS Developer</strong> — Fintech &amp; Enterprise Applications</div>
+    <p class="summary">Results-driven iOS Developer with 6+ years of experience and strong expertise in Swift, Objective-C, UIKit, REST API integration, and modern iOS architecture. Experienced in developing secure, high-performance banking and fintech applications, implementing complex features, optimizing app performance, and delivering scalable, user-centric solutions. Passionate about writing clean, maintainable code, collaborating with cross-functional teams, and continuously learning new technologies to build reliable and innovative mobile applications.</p>
+  </header>
+
+  <section class="section" id="projects">
+    <div class="sec-head">
+      <h2>Projects</h2>
+      <span class="sec-count">16 entries</span>
+    </div>
+    <div class="statement">
+
+      <div class="entry">
+        <div class="row">
+          <span class="idx">01</span>
+          <span class="p-name">JS Mobile (Digital Banking / Fintech Application)</span>
+          <span class="p-co">App In Snap Pvt Limited</span>
+        </div>
+        <div class="entry-body">
+          <div class="sub-label">1.0 (Objective-C with Swift Integration)</div>
+          <ul>
+            <li>Contributed to the development of the legacy Objective-C application while implementing new features in Swift.</li>
+            <li>Designed and developed the complete Limit Management module, including UI, business logic, and REST API integration.</li>
+            <li>Worked on multiple feature enhancements, module improvements, and production bug fixes.</li>
+            <li>Improved application performance, stability, and maintainability through code optimization.</li>
+          </ul>
+          <div class="sub-label">2.0 (Revamp)</div>
+          <ul>
+            <li>Played a key role in developing the complete JS Mobile Revamp application in collaboration with the development team.</li>
+            <li>Led the iOS team, coordinating development activities and ensuring timely delivery of project milestones.</li>
+            <li>Designed and implemented the application's architecture, focusing on scalability, maintainability, and code quality.</li>
+            <li>Implemented multiple security features to enhance application security and protect sensitive user data.</li>
+            <li>Refactored and optimized the codebase, improving performance, maintainability, and overall application quality.</li>
+            <li>Developed complete modules from design through deployment, including UI implementation and REST API integration.</li>
+            <li>Recently developed and enhanced the Customize Bundles module, implementing new business requirements and improving the user experience.</li>
+            <li>Continuously working on new banking features, feature enhancements, performance improvements, and production bug fixes.</li>
+            <li>Collaborated closely with backend, QA, product, and business teams to deliver secure and high-quality banking solutions.</li>
+          </ul>
+          <a class="view-link" href="https://apps.apple.com/pk/app/js-mobile/id1561630920" target="_blank" rel="noopener">View on App Store →</a>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="row">
+          <span class="idx">02</span>
+          <span class="p-name">Bank Islami (Digital Banking / Fintech Application)</span>
+          <span class="p-co">App In Snap Pvt Limited</span>
+        </div>
+        <div class="entry-body">
+          <ul>
+            <li>Worked on multiple modules of the BankIslami mobile banking application.</li>
+            <li>Implemented feature enhancements and integrated REST APIs.</li>
+            <li>Resolved production bugs and improved application performance and stability.</li>
+            <li>Contributed to UI improvements and application maintenance.</li>
+          </ul>
+          <a class="view-link" href="https://apps.apple.com/pk/app/bankislami/id6717596631" target="_blank" rel="noopener">View on App Store →</a>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="row">
+          <span class="idx">03</span>
+          <span class="p-name">Zindigi (Digital Banking / Fintech Application)</span>
+          <span class="p-co"></span>
+        </div>
+        <div class="entry-body">
+          <ul>
+            <li>Worked on multiple features of the application.</li>
+            <li>Implemented feature enhancements and resolved production bugs.</li>
+            <li>Developed UI updates and integrated REST APIs.</li>
+            <li>Improved application performance, stability, and overall user experience.</li>
+          </ul>
+          <a class="view-link" href="https://apps.apple.com/pk/app/zindigi-all-in-one-finance/id1592606621" target="_blank" rel="noopener">View on App Store →</a>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="row">
+          <span class="idx">04</span>
+          <span class="p-name">Genix Drive (Trip Tracking Application)</span>
+          <span class="p-co">App In Snap Pvt Limited</span>
+        </div>
+        <div class="entry-body">
+          <ul>
+            <li>Contributed to the development and enhancement of an Objective-C application using Swift.</li>
+            <li>Developed and maintained Premium Features, enabling users to subscribe to premium plans and unlock additional functionality.</li>
+            <li>Integrated subscription workflows and implemented feature access based on the user's subscription status.</li>
+            <li>Developed functionality that allows users to connect with other Genix Drive users and send Live Tracking requests.</li>
+            <li>Worked on modules displaying trip history, driving score, speed analysis, and safe driving insights to help users monitor their driving behavior.</li>
+            <li>Developed UI screens and integrated REST APIs for trip data, subscriptions, and user interactions.</li>
+            <li>Resolved bugs, optimized existing modules, and improved application performance and stability.</li>
+            <li>Collaborated with cross-functional teams to deliver new features while maintaining compatibility with the existing Objective-C codebase.</li>
+          </ul>
+          <a class="view-link" href="https://apps.apple.com/pk/app/genixdrive/id1610335760" target="_blank" rel="noopener">View on App Store →</a>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="row">
+          <span class="idx">05</span>
+          <span class="p-name">HRMS (Human Resource Management System)</span>
+          <span class="p-co">App In Snap Pvt Limited</span>
+        </div>
+        <div class="entry-body">
+          <ul>
+            <li>Contributed to the development and enhancement of multiple modules within the HRMS application.</li>
+            <li>Developed Attendance Dashboard with interactive graphs and analytics to visualize employee attendance data.</li>
+            <li>Implemented new features and enhanced existing functionalities based on business requirements.</li>
+            <li>Developed UI/UX screens and integrated REST APIs for seamless communication with backend services.</li>
+            <li>Worked on employee self-service modules, including Check-In/Check-Out, Leave Management, and Work From Home (WFH) requests.</li>
+            <li>Implemented functionality for employees to download official documents and HR letters directly from the application.</li>
+            <li>Performed bug fixes, code optimization, and performance improvements to enhance application stability and user experience.</li>
+            <li>Collaborated with cross-functional teams to deliver scalable and maintainable solutions.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="row">
+          <span class="idx">06</span>
+          <span class="p-name">JS Zindgi BVS (Biometric Verification System)</span>
+          <span class="p-co">App In Snap Pvt Limited</span>
+        </div>
+        <div class="entry-body">
+          <ul>
+            <li>Developed the application end-to-end for JS Bank and Zindigi customers.</li>
+            <li>Implemented secure Sign In and user authentication workflows.</li>
+            <li>Developed the Biometric Verification System (BVS) flow to determine whether biometric verification was required and guided users through the verification process.</li>
+            <li>Designed and developed responsive UI/UX screens following project requirements.</li>
+            <li>Integrated REST APIs for authentication, biometric verification, and customer onboarding workflows.</li>
+            <li>Implemented input validations, error handling, and secure data communication to ensure a reliable user experience.</li>
+            <li>Collaborated with backend teams to ensure seamless integration and successful verification flows.</li>
+            <li>Performed application testing, bug fixing, and performance optimization to deliver a stable production-ready application.</li>
+          </ul>
+          <a class="view-link" href="https://apps.apple.com/pk/app/js-bvs/id1618188083" target="_blank" rel="noopener">View on App Store →</a>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="row">
+          <span class="idx">07</span>
+          <span class="p-name">IGNITE (Fireworks Control Application)</span>
+          <span class="p-co">Appic Solutions</span>
+        </div>
+        <div class="entry-body">
+          <ul>
+            <li>Contributed to the development and enhancement of a Bluetooth-enabled fireworks control application.</li>
+            <li>Implemented new features and enhanced existing modules based on business requirements.</li>
+            <li>Developed Bluetooth communication to connect the application with the fireworks control hardware for secure and reliable operation.</li>
+            <li>Worked on fireworks show sequencing, enabling users to create and execute complete event shows (e.g., New Year celebrations, concerts, and special events).</li>
+            <li>Implemented functionality to synchronize fireworks with background music, ensuring effects were triggered automatically in perfect timing with the audio track.</li>
+            <li>Enhanced the application's scheduling and playback logic to provide smooth, synchronized fireworks performances.</li>
+            <li>Performed bug fixes, UI improvements, and performance optimizations to improve application stability and user experience.</li>
+            <li>Collaborated with cross-functional teams to test and validate live event execution scenarios.</li>
+          </ul>
+          <a class="view-link" href="https://apps.apple.com/pk/app/ignite-firing-systems/id1544453017" target="_blank" rel="noopener">View on App Store →</a>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="row">
+          <span class="idx">08</span>
+          <span class="p-name">RemixReroc (Social Media Application)</span>
+          <span class="p-co">Appic Solutions</span>
+        </div>
+        <div class="entry-body">
+          <ul>
+            <li>Developed a social media application with end-to-end functionality.</li>
+            <li>Implemented photo/video posts with Like, Comment, Share, and Stories features.</li>
+            <li>Integrated real-time chat between users.</li>
+            <li>Developed custom video editing features, including slow-motion and fast-motion effects.</li>
+            <li>Enhanced application performance and user experience through feature optimization.</li>
+          </ul>
+          <a class="view-link" href="https://apps.apple.com/us/app/remixreroc/id1568254868" target="_blank" rel="noopener">View on App Store →</a>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="row">
+          <span class="idx">09</span>
+          <span class="p-name">SurroGift</span>
+          <span class="p-co">Appic Solutions</span>
+        </div>
+        <div class="entry-body">
+          <ul>
+            <li>Developed the application UI and integrated REST APIs.</li>
+            <li>Integrated Firebase Firestore for real-time chat.</li>
+            <li>Contributed to feature enhancements, bug fixes, and application stability.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="row">
+          <span class="idx">10</span>
+          <span class="p-name">EyeScout (Football Coach Management Application)</span>
+          <span class="p-co">Appic Solutions</span>
+        </div>
+        <div class="entry-body">
+          <ul>
+            <li>Worked on multiple modules of a football coach management application.</li>
+            <li>Integrated Firebase Realtime Database for real-time data synchronization.</li>
+            <li>Implemented feature enhancements and resolved bugs.</li>
+            <li>Improved application performance and overall user experience.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="row">
+          <span class="idx">11</span>
+          <span class="p-name">Jullo</span>
+          <span class="p-co">UniByte Technology</span>
+        </div>
+        <div class="entry-body">
+          <ul>
+            <li>Converted the application from Objective-C to Swift.</li>
+            <li>Implemented JSON parsing for API integration.</li>
+            <li>Resolved migration-related issues and maintained application functionality.</li>
+            <li>Improved application stability through bug fixes and code enhancements.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="row">
+          <span class="idx">12</span>
+          <span class="p-name">DR Services</span>
+          <span class="p-co">UniByte Technology</span>
+        </div>
+        <div class="entry-body">
+          <ul>
+            <li>Worked on a Doctor Services application, focusing on UI development and enhancements.</li>
+            <li>Integrated the Stripe SDK for secure payment processing.</li>
+            <li>Implemented payment-related workflows and user interactions.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="row">
+          <span class="idx">13</span>
+          <span class="p-name">ApniFood (Food Delivery Application)</span>
+          <span class="p-co">UniByte Technology</span>
+        </div>
+        <div class="entry-body">
+          <ul>
+            <li>Developed a replica of the KraveKart Food Delivery application.</li>
+            <li>Implemented custom modifications and feature enhancements based on business requirements.</li>
+            <li>Customized UI components and application workflows.</li>
+            <li>Resolved bugs and improved application performance and stability.</li>
+          </ul>
+          <a class="view-link" href="https://apps.apple.com/pk/app/apnifood/id1546086568" target="_blank" rel="noopener">View on App Store →</a>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="row">
+          <span class="idx">14</span>
+          <span class="p-name">KhanaHome (Food Delivery Application)</span>
+          <span class="p-co">UniByte Technology</span>
+        </div>
+        <div class="entry-body">
+          <ul>
+            <li>Developed a replica of the KraveKart Food Delivery application.</li>
+            <li>Implemented custom modifications and feature enhancements based on business requirements.</li>
+            <li>Customized UI components and application workflows.</li>
+            <li>Resolved bugs and improved application performance and stability.</li>
+          </ul>
+          <a class="view-link" href="https://apps.apple.com/pk/app/khanahome-local-food-delivery/id1462410628" target="_blank" rel="noopener">View on App Store →</a>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="row">
+          <span class="idx">15</span>
+          <span class="p-name">Kravekart (Food Delivery Application)</span>
+          <span class="p-co">UniByte Technology</span>
+        </div>
+        <div class="entry-body">
+          <ul>
+            <li>Converted the Food Delivery application from Objective-C to Swift.</li>
+            <li>Enhanced and maintained multiple application modules by implementing required changes.</li>
+            <li>Resolved bugs and improved application performance and stability.</li>
+            <li>Worked on UI updates and feature enhancements while ensuring a seamless user experience.</li>
+          </ul>
+          <a class="view-link" href="https://apps.apple.com/pk/app/kravekart/id1496603529" target="_blank" rel="noopener">View on App Store →</a>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="row">
+          <span class="idx">16</span>
+          <span class="p-name">Baby Lullaby</span>
+          <span class="p-co">University FYP</span>
+        </div>
+        <div class="entry-body">
+          <ul>
+            <li>Developed an iOS application as a Final Year Project for Meta University.</li>
+            <li>Implemented functionality to save and manage custom lullaby audio and video files.</li>
+            <li>Integrated baby cry detection to automatically identify when a baby is crying.</li>
+            <li>Developed a priority-based playback mechanism that automatically plays the configured lullaby based on user-defined priority.</li>
+            <li>Built intuitive UI components and integrated media playback to provide a smooth user experience.</li>
+          </ul>
+          <div class="tags"><span class="tag">Swift</span><span class="tag">Sqlite</span><span class="tag">AVFoundation</span><span class="tag">Mar 2019 - Jul 2019</span></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    Muhammad Junaid — Senior iOS Developer, Fintech &amp; Enterprise Applications
+  </footer>
+</div>
+
+</body>
+</html>
